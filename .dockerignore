@@ -1,0 +1,5 @@
+.git
+outputs
+**/__pycache__
+docs/assets
+docs/media
